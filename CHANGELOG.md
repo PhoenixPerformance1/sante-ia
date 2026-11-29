@@ -4,6 +4,19 @@ Journal chronologique des modifications et déploiements du projet Santé & IA (
 
 ---
 
+## [1.2.0] - 2026-11-29
+- **Opérateur :** Chaddouk (pierr) [via Atlas]
+- **Action :** 
+  - Passage de la landing page `sante-ia.fr` du mode pré-lancement (« Parution Hiver 2026 / 2027 ») au mode **Disponible dès maintenant sur Amazon** (`https://www.amazon.fr/dp/B0HT7HKT5P`).
+  - Mise en avant dans le Hero du statut opérationnel « Disponible dès maintenant sur Amazon », d'un CTA primaire `Commander sur Amazon`, d'un CTA secondaire `Dédicaces & commandes groupées` et d'une couverture cliquable pointant vers la fiche Amazon.
+  - Ajout d'un bouton `Commander` permanent dans le header sticky (desktop et mobile).
+  - Déplacement et repositionnement du formulaire Brevo (`/api/subscribe`) dans une section dédiée `#actualites` (*Dédicaces, commandes groupées & actualités* dès janvier) afin de conserver une seule intention primaire dans le Hero.
+  - Mise à jour des balises SEO/Open Graph et des liens du footer.
+- **Raison / Contexte :** Parution officielle de l'ouvrage du Dr Elias Chaddouk sur Amazon.fr (ASIN `B0HT7HKT5P`).
+- **Impact & Validation :** Vérification responsive desktop & mobile, conservation intégrale de l'intégration Brevo (`/api/subscribe`), déploiement production sur `sante-ia.fr`.
+
+---
+
 ## [1.1.0] - 2026-11-17
 - **Opérateur :** Chaddouk (pierr) [via Atlas]
 - **Action :** 
