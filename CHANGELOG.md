@@ -4,6 +4,14 @@ Journal chronologique des modifications et déploiements du projet Santé & IA (
 
 ---
 
+## [1.2.1] - 2026-11-29
+- **Opérateur :** Chaddouk (pierr) [via Atlas]
+- **Action :** Retrait des mentions « dédicaces » au profit de la formulation « Présentiel & commandes groupées » (navigation, CTA secondaire, section `#actualites` et footer).
+- **Raison / Contexte :** Alignement éditorial demandé par Chaddouk pour mettre l'accent sur le présentiel et les commandes groupées.
+- **Impact & Validation :** Déployé sur `sante-ia.fr`, 0 occurrence restante de « dédicace ».
+
+---
+
 ## [1.2.0] - 2026-11-29
 - **Opérateur :** Chaddouk (pierr) [via Atlas]
 - **Action :** 
