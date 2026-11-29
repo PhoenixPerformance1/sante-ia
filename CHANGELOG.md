@@ -4,6 +4,16 @@ Journal chronologique des modifications et déploiements du projet Santé & IA (
 
 ---
 
+## [1.2.2] - 2026-11-29
+- **Opérateur :** Chaddouk (pierr) [via Atlas]
+- **Action :**
+  - Remplacement du portrait de l'auteur (`assets/dr_elias_chaddouk.webp` et `.png`, recadrage carré 600×600) par la nouvelle photo sur fond bleu marine pour un contraste optimal sur la carte blanche Light Mode.
+  - Ajout d'un bouton de contact direct (`Contacter l'auteur` → `mailto:contact@sante-ia.fr`) avec mention visible `contact@sante-ia.fr` dans la section `#auteur`, ainsi qu'un lien `Contact` dans le footer.
+- **Raison / Contexte :** Demande du Dr Elias Chaddouk sur WhatsApp (nouvelle photo studio + possibilité de le contacter directement par e-mail).
+- **Impact & Validation :** Portrait recadré et optimisé en WebP/PNG, liens `mailto:contact@sante-ia.fr` vérifiés et déployés en production.
+
+---
+
 ## [1.2.1] - 2026-11-29
 - **Opérateur :** Chaddouk (pierr) [via Atlas]
 - **Action :** Retrait des mentions « dédicaces » au profit de la formulation « Présentiel & commandes groupées » (navigation, CTA secondaire, section `#actualites` et footer).

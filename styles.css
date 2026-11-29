@@ -571,6 +571,28 @@ body {
   margin-bottom: 0;
 }
 
+.author-actions {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+@media (min-width: 768px) {
+  .author-actions {
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+  }
+}
+
+.author-email-hint {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
 /* Applications Grid (Numbered 01-04) */
 .applications-grid {
   display: grid;
