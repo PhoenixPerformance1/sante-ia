@@ -4,6 +4,16 @@ Journal chronologique des modifications et déploiements du projet Santé & IA (
 
 ---
 
+## [1.2.3] - 2026-11-30
+- **Opérateur :** Chaddouk (pierr) [via Atlas]
+- **Action :**
+  - Ajout d'un bouton direct `Demander une commande groupée` (`mailto:contact@sante-ia.fr` avec objet et trame pré-remplis) dans la section `#actualites` (*Présentiel, commandes groupées & actualités*).
+  - Transformation de l'adresse `contact@sante-ia.fr` affichée (section `#auteur` et section `#actualites`) en bouton cliquable « Copier l'adresse » avec feedback visuel instantané (`Adresse copiée`), afin d'offrir une alternative fluide aux utilisateurs sans client mail desktop associé à `mailto:`.
+- **Raison / Contexte :** Clarifier le parcours de demande de commande groupée pour les établissements/entreprises et pallier les environnements web/Windows sans gestionnaire `mailto:` configuré.
+- **Impact & Validation :** Déployé en production sur `sante-ia.fr`, bouton de copie et liens `mailto:` opérationnels.
+
+---
+
 ## [1.2.2] - 2026-11-29
 - **Opérateur :** Chaddouk (pierr) [via Atlas]
 - **Action :**

@@ -54,4 +54,34 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   }
+
+  // Click-to-copy email helper (fallback for browsers without desktop mailto handler)
+  const copyButtons = document.querySelectorAll('[data-copy-email]');
+  copyButtons.forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const email = btn.getAttribute('data-copy-email');
+      const textEl = btn.querySelector('.email-copy-text');
+      if (!email || !textEl) return;
+
+      try {
+        await navigator.clipboard.writeText(email);
+      } catch {
+        const tempInput = document.createElement('input');
+        tempInput.value = email;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+      }
+
+      const originalText = textEl.textContent;
+      textEl.textContent = 'Adresse copiée';
+      btn.classList.add('is-copied');
+
+      setTimeout(() => {
+        textEl.textContent = originalText;
+        btn.classList.remove('is-copied');
+      }, 2200);
+    });
+  });
 });
