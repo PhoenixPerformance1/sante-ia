@@ -491,6 +491,17 @@ body {
   font-size: 0.75rem;
   color: var(--text-muted);
   margin-top: 0.65rem;
+  line-height: 1.5;
+}
+
+.note-link {
+  color: var(--accent-primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.note-link:hover {
+  color: var(--accent-hover);
 }
 
 /* Book Mockup Visual */

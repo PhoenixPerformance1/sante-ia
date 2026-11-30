@@ -255,14 +255,21 @@
             <p class="newsletter-subdesc">Inscrivez-vous gratuitement pour être informé des rencontres en présentiel et des actualités Santé & IA.</p>
             <form class="waitlist-form" id="waitlistForm">
               <label for="emailInput" class="sr-only">Votre adresse e-mail professionnelle</label>
-              <input type="email" id="emailInput" class="form-input" placeholder="Votre adresse e-mail" required>
+              <input type="email" id="emailInput" class="form-input" placeholder="Votre adresse e-mail" required autocomplete="email">
               <button type="submit" id="submitBtn" class="btn-primary" data-action="subscribe-waitlist">
                 <span>S'inscrire</span>
               </button>
             </form>
 
             <div class="alert-feedback" id="alertFeedback" role="status" aria-live="polite"></div>
-            <p class="form-note">Inscription libre et gratuite. Désinscription d'un simple clic à tout moment.</p>
+            <noscript>
+              <p class="form-note">
+                JavaScript étant désactivé sur votre poste, vous pouvez vous inscrire directement par e-mail : <a href="mailto:contact@sante-ia.fr?subject=Inscription%20Actualit%C3%A9s%20Sant%C3%A9%20%26%20IA" class="note-link">contact@sante-ia.fr</a>.
+              </p>
+            </noscript>
+            <p class="form-note">
+              Inscription libre et gratuite. Désinscription en 1 clic. Réseau hospitalier restreint ? Écrivez à <a href="mailto:contact@sante-ia.fr?subject=Inscription%20Actualit%C3%A9s%20Sant%C3%A9%20%26%20IA" class="note-link">contact@sante-ia.fr</a>.
+            </p>
           </div>
         </div>
       </div>

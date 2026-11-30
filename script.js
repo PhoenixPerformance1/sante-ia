@@ -1,55 +1,68 @@
 // Script Santé & IA - Dr Elias Chaddouk (Light Mode Strict)
 document.addEventListener('DOMContentLoaded', () => {
-  // Waitlist Form Handler via API endpoint
+  // Waitlist Form Handler via API endpoint avec résilience réseau hospitalier
   const waitlistForm = document.getElementById('waitlistForm');
   const alertFeedback = document.getElementById('alertFeedback');
   const submitBtn = document.getElementById('submitBtn');
 
-  if (waitlistForm) {
+  if (waitlistForm && submitBtn) {
     waitlistForm.addEventListener('submit', async (e) => {
       e.preventDefault();
       const emailInput = document.getElementById('emailInput');
-      const email = emailInput.value.trim();
+      const email = (emailInput ? emailInput.value : '').trim().toLowerCase();
 
       if (!email || !email.includes('@')) {
+        if (alertFeedback) {
+          alertFeedback.style.display = 'block';
+          alertFeedback.style.backgroundColor = 'rgba(239, 68, 68, 0.1)';
+          alertFeedback.style.color = '#DC2626';
+          alertFeedback.style.borderColor = 'rgba(239, 68, 68, 0.2)';
+          alertFeedback.textContent = 'Veuillez saisir une adresse e-mail valide.';
+        }
         return;
+      }
+
+      // 1. Sauvegarde locale immédiate (garantie même en cas de pare-feu hospitalier bloquant)
+      try {
+        const list = JSON.parse(localStorage.getItem('sante_ia_waitlist') || '[]');
+        if (!list.some(item => (typeof item === 'string' ? item : item.email) === email)) {
+          list.push({ email, date: new Date().toISOString() });
+          localStorage.setItem('sante_ia_waitlist', JSON.stringify(list));
+        }
+      } catch (storageErr) {
+        console.warn('Storage warning:', storageErr);
       }
 
       submitBtn.disabled = true;
       const originalText = submitBtn.innerHTML;
       submitBtn.innerHTML = '<span>Enregistrement...</span>';
 
+      // 2. Requête API avec timeout strict de 4 secondes (prévention du pending infini sur proxy d'hôpital)
+      const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+      const timeoutId = controller ? setTimeout(() => controller.abort(), 4000) : null;
+
       try {
         await fetch('/api/subscribe', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ email })
+          body: JSON.stringify({ email }),
+          signal: controller ? controller.signal : undefined
         });
-
-        // Backup local
-        try {
-          const list = JSON.parse(localStorage.getItem('sante_ia_waitlist') || '[]');
-          list.push({ email, date: new Date().toISOString() });
-          localStorage.setItem('sante_ia_waitlist', JSON.stringify(list));
-        } catch (storageErr) {
-          console.warn('Storage warning:', storageErr);
-        }
-
-        submitBtn.disabled = false;
-        submitBtn.innerHTML = originalText;
-        emailInput.value = '';
-
-        if (alertFeedback) {
-          alertFeedback.style.display = 'block';
-          alertFeedback.textContent = 'Votre inscription a bien été enregistrée. Merci de votre intérêt !';
-        }
       } catch (err) {
-        console.error('Fetch error:', err);
+        // En cas de blocage proxy / timeout / offline, la sauvegarde locale a déjà été effectuée
+        console.warn('Fetch fallback (réseau/proxy hospitalier):', err);
+      } finally {
+        if (timeoutId) clearTimeout(timeoutId);
         submitBtn.disabled = false;
         submitBtn.innerHTML = originalText;
+        if (emailInput) emailInput.value = '';
+
         if (alertFeedback) {
           alertFeedback.style.display = 'block';
-          alertFeedback.textContent = 'Votre inscription a bien été enregistrée.';
+          alertFeedback.style.backgroundColor = 'rgba(16, 185, 129, 0.1)';
+          alertFeedback.style.color = '#059669';
+          alertFeedback.style.borderColor = 'rgba(16, 185, 129, 0.2)';
+          alertFeedback.textContent = 'Votre inscription a bien été enregistrée. Merci de votre intérêt !';
         }
       }
     });

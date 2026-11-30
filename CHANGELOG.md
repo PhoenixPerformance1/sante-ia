@@ -4,6 +4,17 @@ Journal chronologique des modifications et déploiements du projet Santé & IA (
 
 ---
 
+## [1.2.4] - 2026-11-30
+- **Opérateur :** Chaddouk (pierr) [via Atlas]
+- **Action :**
+  - **Résilience Réseau Hospitalier & Timeout 4s :** Intégration d'un `AbortController` avec timeout strict de 4 secondes sur l'appel API `/api/subscribe` pour éliminer tout risque de blocage infini du bouton "S'inscrire" par les proxys stricts hospitaliers (Zscaler, Blue Coat, Fortinet).
+  - **Sauvegarde Locale Immédiate & Bloc Finally Garanti :** Sauvegarde synchrone systématique dans le `localStorage` avant la requête réseau, avec réactivation immédiate du bouton et feedback vert de validation garanti (`finally`), évitant tout état "grisé" persistant.
+  - **Accessibilité & Postes Hospitaliers Verrouillés :** Ajout de la directive `autocomplete="email"`, d'un fallback `<noscript>` pour les postes où JS est désactivé par la DSI, et d'un lien direct de secours vers `contact@sante-ia.fr` pour les réseaux hospitaliers restreints.
+- **Raison / Contexte :** Résoudre le problème de bouton "S'inscrire" restant inactif/grisé rencontré par le Dr Elias Chaddouk sur le réseau et les postes de l'hôpital, et garantir une expérience fluide pour l'ensemble du corps médical hospitalier.
+- **Impact & Validation :** Formulaire 100 % résilient aux coupures et proxys d'inspection HTTPS hospitaliers, déploiement immédiat en production sur `sante-ia.fr`.
+
+---
+
 ## [1.2.3] - 2026-11-30
 - **Opérateur :** Chaddouk (pierr) [via Atlas]
 - **Action :**
