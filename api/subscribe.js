@@ -76,6 +76,6 @@ export default async function handler(req, res) {
     return res.status(200).json({ ok: true, message: 'Inscription enregistrée avec succès' });
   } catch (err) {
     console.error('Subscription error:', err);
-    return res.status(500).json({ error: 'Erreur lors de l’enregistrement', details: err.message });
+    return res.status(500).json({ error: 'Erreur lors de l’enregistrement' });
   }
 }
