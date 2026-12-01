@@ -20,6 +20,7 @@ sante-ia/
 │   ├── couverture_manuel_llm_sante.png  # Couverture originale recadrée
 │   ├── dr_elias_chaddouk.webp           # Portrait Dr Elias Chaddouk (web)
 │   ├── dr_elias_chaddouk.png            # Portrait original recadré
+│   ├── extrait-manuel-llm-sante.pdf     # Extrait gratuit officiel (9 pages, PDF)
 │   ├── QR_CODE_SANTE_IA_300DPI.png      # QR Code print haute définition pour le livre
 │   ├── qr_sante_ia.svg                  # QR Code vectoriel SVG
 │   └── qr_sante_ia_2000px.png           # QR Code matriciel 2000px

@@ -40,6 +40,7 @@
           <a href="#ouvrage" class="nav-link">L'Ouvrage</a>
           <a href="#auteur" class="nav-link">L'Auteur</a>
           <a href="#applications" class="nav-link">Applications</a>
+          <a href="#extrait" class="nav-link">Extrait</a>
           <a href="#actualites" class="nav-link">Présentiel & Groupes</a>
         </nav>
 
@@ -95,16 +96,22 @@
             </a>
 
             <a
-              href="#actualites"
+              href="assets/extrait-manuel-llm-sante.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               class="btn-secondary btn-lg"
-              data-action="scroll-group-orders"
+              data-action="read-excerpt-hero"
             >
-              Présentiel & commandes groupées
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+              </svg>
+              <span>Lire un extrait (PDF)</span>
             </a>
           </div>
 
           <p class="hero-footnote">
-            Achat individuel expédié par Amazon.fr · Rencontres en présentiel et tarifs préférentiels groupés dès janvier.
+            Achat individuel expédié par Amazon.fr · <a href="#actualites" class="note-link" data-action="scroll-group-orders">Présentiel et commandes groupées dès janvier</a>.
           </p>
         </div>
 
@@ -213,7 +220,80 @@
       </div>
     </section>
 
-    <!-- Group Orders, Signings & Newsletter Section (Section 4) -->
+    <!-- Free Excerpt Section (Section 4) -->
+    <section class="section" id="extrait">
+      <div class="container">
+        <div class="excerpt-card">
+          <div class="excerpt-copy">
+            <h2 class="section-title">Feuilleter un extrait gratuit</h2>
+            <p class="excerpt-desc">
+              Découvrez une sélection de 9 pages issues du manuel pour apprécier sa méthode, ses schémas cliniques et ses grilles de vérification opérationnelles.
+            </p>
+            <div class="excerpt-actions">
+              <a
+                href="assets/extrait-manuel-llm-sante.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-primary"
+                data-action="open-excerpt-pdf"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                </svg>
+                <span>Lire l'extrait (9 pages)</span>
+              </a>
+              <a
+                href="assets/extrait-manuel-llm-sante.pdf"
+                download="Extrait_Manuel_LLM_Sante_Dr_Elias_Chaddouk.pdf"
+                class="btn-secondary"
+                data-action="download-excerpt-pdf"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" x2="12" y1="15" y2="3"></line>
+                </svg>
+                <span>Télécharger le PDF</span>
+              </a>
+            </div>
+            <p class="form-note">Format PDF · 9 pages · Consultation libre et immédiate, sans inscription.</p>
+          </div>
+
+          <div class="excerpt-toc">
+            <h3 class="excerpt-toc-title">Au sommaire de l'extrait</h3>
+            <ul class="excerpt-list">
+              <li class="excerpt-item">
+                <span class="excerpt-ref">Guide</span>
+                <span class="excerpt-label">Parcours de lecture conseillé et 10 principes de l'usage responsable</span>
+              </li>
+              <li class="excerpt-item">
+                <span class="excerpt-ref">Chap. 1</span>
+                <span class="excerpt-label">Fonctionnement d'un LLM et schéma des 6 étapes d'un prompt</span>
+              </li>
+              <li class="excerpt-item">
+                <span class="excerpt-ref">Chap. 6</span>
+                <span class="excerpt-label">Détection des hallucinations et grille d'évaluation critique</span>
+              </li>
+              <li class="excerpt-item">
+                <span class="excerpt-ref">Chap. 8</span>
+                <span class="excerpt-label">Les trois principes de gouvernance et de transparence</span>
+              </li>
+              <li class="excerpt-item">
+                <span class="excerpt-ref">Chap. 10</span>
+                <span class="excerpt-label">Protection des données de santé : les limites de la pseudonymisation</span>
+              </li>
+              <li class="excerpt-item">
+                <span class="excerpt-ref">Chap. 16</span>
+                <span class="excerpt-label">Schéma décisionnel général avant de recourir à un LLM</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Group Orders, Signings & Newsletter Section (Section 5) -->
     <section class="section" id="actualites">
       <div class="container">
         <div class="newsletter-card">
@@ -286,6 +366,7 @@
         <a href="#ouvrage" class="footer-link">L'Ouvrage</a>
         <a href="#auteur" class="footer-link">L'Auteur</a>
         <a href="#applications" class="footer-link">Applications</a>
+        <a href="#extrait" class="footer-link">Extrait</a>
         <a href="#actualites" class="footer-link">Présentiel & Groupes</a>
         <a href="mailto:contact@sante-ia.fr?subject=Contact%20depuis%20sante-ia.fr" class="footer-link" data-action="contact-footer-email">Contact</a>
         <a href="https://www.amazon.fr/dp/B0HT7HKT5P" target="_blank" rel="noopener noreferrer" class="footer-link">Amazon</a>

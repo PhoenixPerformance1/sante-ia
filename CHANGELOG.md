@@ -4,6 +4,18 @@ Journal chronologique des modifications et déploiements du projet Santé & IA (
 
 ---
 
+## [1.3.0] - 2026-12-01
+- **Opérateur :** Chaddouk (pierr) [via Atlas]
+- **Action :**
+  - Intégration de l'extrait gratuit de 9 pages du manuel (`assets/extrait-manuel-llm-sante.pdf`, 3,3 Mo) envoyé par le Dr Elias Chaddouk sur WhatsApp.
+  - Ajout d'un bouton secondaire `Lire un extrait (PDF)` directement dans le Hero (ouverture immédiate dans un nouvel onglet), tout en conservant le lien direct vers `#actualites` (*Présentiel et commandes groupées*) dans la note sous les CTA.
+  - Création de la section dédiée `#extrait` (*Feuilleter un extrait gratuit*) avec double action (`Lire l'extrait (9 pages)` en consultation directe + `Télécharger le PDF` en téléchargement natif) et sommaire détaillé des 6 repères extraits (Guide, Chap. 1, 6, 8, 10 et 16).
+  - Ajout du lien `Extrait` dans le menu de navigation principal et le footer.
+- **Raison / Contexte :** Demande directe du Dr Elias Chaddouk par WhatsApp (*« Si tu peux ajoute l'extrait sur le site. Merci. »*) afin de permettre aux professionnels de santé de feuilleter l'ouvrage avant achat ou commande groupée.
+- **Impact & Validation :** PDF servi en HTTPS via Vercel Edge CDN (`assets/extrait-manuel-llm-sante.pdf`), lecture navigateur et téléchargement vérifiés en production sur `sante-ia.fr`.
+
+---
+
 ## [1.2.4] - 2026-11-30
 - **Opérateur :** Chaddouk (pierr) [via Atlas]
 - **Action :**
