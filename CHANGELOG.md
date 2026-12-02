@@ -4,6 +4,16 @@ Journal chronologique des modifications et déploiements du projet Santé & IA (
 
 ---
 
+## [1.3.1] - 2026-12-02
+- **Opérateur :** Chaddouk (pierr) [via Atlas · Noor · Sam]
+- **Action :**
+  - Ajout en bas de page (section `#relecture`, après `#actualites` et sans surcharge du menu de navigation) d'un bloc discret « Relecture & validation technique » présentant **Pierre Chaddouk**, fondateur de **Phoenix Performance**.
+  - Intégration du portrait officiel (`assets/pierre-chaddouk.webp`/`.jpg`), du logo officiel **Phoenix Performance** (`assets/logo-phoenix-performance.png`) cliquable vers `https://www.phoenix-performance.pro/`, et du logo officiel **Qualiopi** (`assets/qualiopi.webp`/`.png`) avec mention de l'agence d'automatisation IA et de l'organisme de formation IA certifié Qualiopi.
+- **Raison / Contexte :** Renforcer la crédibilité technique et IA de l'ouvrage auprès du corps médical tout en valorisant sobrement le savoir-faire de Phoenix Performance auprès des visiteurs de `sante-ia.fr`.
+- **Impact & Validation :** Bloc intégré à la charte Light Mode existante (`#FFFFFF`, `#F1F5F9`, `#0284C7`, `Inter`, responsive 375px à 4K), assets vérifiés en HTTPS 200 sur `sante-ia.fr`.
+
+---
+
 ## [1.3.0] - 2026-12-01
 - **Opérateur :** Chaddouk (pierr) [via Atlas]
 - **Action :**
